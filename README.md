@@ -7,7 +7,7 @@ A new class of **asymptotically optimal sampling-based motion planners** using *
 The framework currently includes two asymptotically optimal planners:
 
 - **Bidirectional Lazy Informed Trees (BLIT\*)**
-- **A second planner**, which will be released soon
+- **Bidirectional Repaired Informed Trees**, which will be released soon
 
 Additional implementations, documentation, and experimental results will be added as the project develops.
 
