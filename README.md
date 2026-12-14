@@ -2,7 +2,7 @@
 
 A new class of **asymptotically optimal sampling-based motion planners** using **lazy bidirectional heuristic search** will be released soon.
 
-Watch the video to see how [BLIT* and BRIT*](https://youtu.be/Get9rnM1YSk?si=YzBfPRGKCpogHZrz) grow their motion trees and find solutions compared with other state-of-the-art motion planners.
+Watch the video to see how [BLIT* and BRIT*](https://youtu.be/Get9rnM1YSk?si=YzBfPRGKCpogHZrz) grow their motion trees and find solutions.
 ## Overview
 
 The framework currently includes two asymptotically optimal planners:
