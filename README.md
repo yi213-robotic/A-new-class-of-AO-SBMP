@@ -2,7 +2,6 @@
 
 A new class of **asymptotically optimal sampling-based motion planners** using **lazy bidirectional heuristic search** will be released soon.
 
-Watch the video to see how [BLIT* and BRIT*](https://youtu.be/Get9rnM1YSk?si=YzBfPRGKCpogHZrz) grow their motion trees and find solutions.
 ## Overview
 
 The framework currently includes two asymptotically optimal planners:
@@ -11,6 +10,8 @@ The framework currently includes two asymptotically optimal planners:
 - **Bidirectional Repaired Informed Trees (BRIT\*)**
 
 Additional implementations, documentation, and experimental results will be added as the project develops.
+
+Watch the video to see how [BLIT* and BRIT*](https://youtu.be/Get9rnM1YSk?si=YzBfPRGKCpogHZrz) grow their motion trees and find solutions.
 
 ## BLIT\* in This Repository
 
