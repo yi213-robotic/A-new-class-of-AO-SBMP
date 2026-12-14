@@ -13,6 +13,8 @@ Additional implementations, documentation, and experimental results will be adde
 
 Watch the video to see how [BLIT* and BRIT*](https://youtu.be/Get9rnM1YSk?si=YzBfPRGKCpogHZrz) grow their motion trees and find solutions.
 
+For more details, please refer to our [paper](https://arxiv.org/abs/2612.18940).
+
 ## BLIT\* in This Repository
 
 The BLIT\* implementation provided in this repository is an **optimized standalone version** of the planner.
