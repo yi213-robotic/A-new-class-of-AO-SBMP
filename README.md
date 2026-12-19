@@ -1,6 +1,6 @@
 # A New Class of Asymptotically Optimal Sampling-Based Motion Planners
 
-A new class of **asymptotically optimal sampling-based motion planners** using **lazy bidirectional heuristic search** will be released soon.
+We introduce a new class of **asymptotically optimal sampling-based motion planners** based on **lazy bidirectional heuristic search**. The official source code is expected to be released between late March and early May 2027.
 
 ## Overview
 
@@ -28,10 +28,10 @@ Compared with the previous GitHub implementation and the OMPL core implementatio
 
 A separate implementation designed for integration into the **OMPL core** will be released later.
 
-## Benchmark Preview: Hard MotionBenchMaker Instances
-<img width="3048" height="750" alt="hard_cases_banner" src="https://github.com/user-attachments/assets/d20ec8e5-289b-49f9-97c0-b556d62e1a05" />
+<!-- ## Benchmark Preview: Hard MotionBenchMaker Instances -->
+<!-- <img width="3048" height="750" alt="hard_cases_banner" src="https://github.com/user-attachments/assets/d20ec8e5-289b-49f9-97c0-b556d62e1a05" /> -->
 
-Three challenging MotionBenchMaker instances selected for our evaluation: the 7-DOF Panda and 8-DOF Fetch reaching deep into shelf compartments, and the 14-DOF bimanual Baxter inserting both arms simultaneously. Green indicates the start configuration, red the goal configuration, and orange the end-effector path.
+<!-- Three challenging MotionBenchMaker instances selected for our evaluation: the 7-DOF Panda and 8-DOF Fetch reaching deep into shelf compartments, and the 14-DOF bimanual Baxter inserting both arms simultaneously. Green indicates the start configuration, red the goal configuration, and orange the end-effector path. -->
 ## Implementation and Attribution for kinodynamic and nonholonomic robotic systems
 
 The C++ implementations of steering functions, including cost and time computations, for the following dynamical systems were independently developed by Yi Wang through translation, adaptation, and modification for the experimental evaluation and benchmarking in our Journal manuscript:
